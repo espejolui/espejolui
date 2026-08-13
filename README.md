@@ -26,6 +26,14 @@ HTML · CSS · Bootstrap · GSAP · ScrollTrigger
 [![Web](https://img.shields.io/badge/Ver_Web-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://nikerecap.vercel.app/)
 [![Repositorio](https://img.shields.io/badge/Repositorio-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/espejolui/nike_recap)
 
+#### Generador de Email — Plantillas de cursos
+Herramienta web para crear emails de cursos: se llenan los datos, se ve la vista previa en vivo y se descarga un HTML listo para enviar.
+
+HTML · CSS · JavaScript (ES Modules)
+
+[![Web](https://img.shields.io/badge/Ver_Web-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://genmail.pages.dev/)
+[![Repositorio](https://img.shields.io/badge/Repositorio-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/espejolui/email_generator)
+
 ## Proyectos Backend
 
 #### Memory Game — Ejercita tu memoria
