@@ -10,8 +10,8 @@ Diseño de APIs, automatización de procesos y modelado de bases de datos con **
 
 ## Proyecto principal
 
-#### Klingo — Plataforma para agendar servicios de limpieza
-Aplicación web que conecta clientes, hogares y empresas, con prestadores independientes de limpieza de identidad verificada: catálogo público, agendamiento con precio claro antes de confirmar, chat, billetera con pagos en línea y panel de informes con embudo de conversión propio. La construí solo como fundador, incluida la migración del backend de Python a Rust.
+#### Klingo — Plataforma de servicios de limpieza (proyecto propio)
+Aplicación web que conecta prestadores de servicios de limpieza y sus derivados con hogares y empresas. Ofrece chat, billetera con recargas y pagos en línea.
 
 Rust (tokio + hyper) · PostgreSQL (SQL sin ORM) · TypeScript · Vite · SSE · Docker · Playwright
 
